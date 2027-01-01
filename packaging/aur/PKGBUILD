@@ -1,6 +1,6 @@
 # Maintainer: James Byrne <james@frostbyrne.io>
 pkgname=claurde
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="AI-gated AUR wrapper: reviews PKGBUILDs with Claude before building"
 arch=('x86_64')

@@ -1,6 +1,6 @@
 [package]
 name = "claurde"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "AI-gated AUR wrapper: reviews PKGBUILDs with Claude before handing off to your AUR helper (paru, yay, pikaur, trizen, or plain makepkg)"
 license = "MIT"
